@@ -1,0 +1,11 @@
+{
+  "name": "responder-trecho",
+  "version": "0.3.0",
+  "description": "Escolha um trecho da resposta e responda com um prompt rápido, aceite ou recuse",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "mportela"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/mportela/claude-responder-trecho"
+}

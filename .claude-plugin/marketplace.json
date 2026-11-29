@@ -1,0 +1,13 @@
+{
+  "name": "claude-responder-trecho",
+  "owner": {
+    "name": "mportela"
+  },
+  "plugins": [
+    {
+      "name": "responder-trecho",
+      "source": "./",
+      "description": "Escolha um trecho da resposta e responda com um prompt rápido, aceite ou recuse"
+    }
+  ]
+}
